@@ -14,17 +14,15 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" width="32%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img align="right" width="30%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-- 🎓 Software Engineering Student
+- 🎓 BS Software Engineering
 - 💻 Software Development
 - ☕ Java & OOP
 - 🌐 Web Development
-- ⚙️ Assembly Language
 - 🧠 Problem Solving
 
 ---
-
 ## 🧬 Developer Profile
 
 ```yaml
