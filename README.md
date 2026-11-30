@@ -187,6 +187,15 @@ Mission: Turning ideas into reality through code
 </div>
 
 ---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/itstoseef/itstoseef/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation"/>
+
+</div>
+
 ---
 
 ## 🎯 My Philosophy
