@@ -48,21 +48,74 @@ Mindset: Learn, Build, Improve, Repeat
 Mission: Turning ideas into reality through code
 ```
 
----
 
-## 💻 Languages & Technologies
+## ⚡ My Technology Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,html,css,js,git,github,vscode&theme=dark"/>
+*The tools behind my ideas.*
 
-<br><br>
+<table width="100%">
+<tr>
+<td align="center" width="450">
 
-<img src="https://img.shields.io/badge/Assembly-8086-3F5148?style=for-the-badge&labelColor=171D1B"/>
-<img src="https://img.shields.io/badge/UML-Software%20Design-647F70?style=for-the-badge&labelColor=171D1B"/>
+<h3>Programming Language</h3>
+
+<img width="55" src="https://skillicons.dev/icons?i=java&theme=dark"/>
+
+<br>
+
+<img src="https://img.shields.io/badge/Java-35453E?style=flat-square"/>
+
+<br>
+
+<sub>Programming & Logic</sub>
+
+</td>
+<td align="center" width="450">
+
+<h3>Web & Application Development</h3>
+
+<img width="175" src="https://skillicons.dev/icons?i=html,css,java&theme=dark"/>
+
+<br>
+
+<sub>Web & Software Technologies</sub>
+
+</td>
+</tr>
+
+<tr>
+<td align="center" width="450">
+<h3>Development Tools</h3>
+
+<img width="235" src="https://skillicons.dev/icons?i=vscode,idea,git,github&theme=dark"/>
+
+<br>
+
+<sub>Development Environment</sub>
+
+</td>
+<td align="center" width="450">
+
+<h3>Software Design</h3>
+
+<img src="https://img.shields.io/badge/UML-35453E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/OOP-647F70?style=for-the-badge"/>
+
+<br>
+
+<sub>Architecture & Modeling</sub>
+
+</td>
+</tr>
+</table>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=647F70&center=true&vCenter=true&width=600&height=35&lines=Learning+new+technologies...;Building+creative+solutions...;Improving+with+every+commit..."/>
 
 </div>
 
+---
 ---
 
 ## 📚 Academic & Technical Journey
@@ -93,19 +146,18 @@ Mission: Turning ideas into reality through code
 
 ---
 
-## 📊 GitHub Statistics
+
+## 📊 GitHub Overview
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=itstoseef&show_icons=true&hide_border=true&title_color=A8B9AC&text_color=EFF3EF&icon_color=8FA99A&bg_color=171D1B&rank_icon=github"/>
+<img width="49%" height="185" src="https://github-readme-stats.vercel.app/api?username=itstoseef&show_icons=true&hide_border=false&border_color=465A4E&border_radius=15&title_color=A8B9AC&text_color=EFF3EF&icon_color=8FA99A&bg_color=171D1B&hide_rank=true&custom_title=GitHub%20Statistics"/>
 
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itstoseef&layout=compact&hide_border=true&title_color=A8B9AC&text_color=EFF3EF&bg_color=171D1B"/>
-
-<br><br>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=itstoseef&hide_border=true&background=171D1B&ring=8FA99A&fire=8FA99A&currStreakLabel=A8B9AC&sideLabels=C8D3CC&currStreakNum=EFF3EF&sideNums=EFF3EF&dates=A8B9AC"/>
+<img width="49%" height="185" src="https://streak-stats.demolab.com?user=itstoseef&hide_border=false&border=465A4E&border_radius=15&background=171D1B&ring=8FA99A&fire=A8B9AC&currStreakLabel=A8B9AC&sideLabels=C8D3CC&currStreakNum=EFF3EF&sideNums=EFF3EF&dates=A8B9AC"/>
 
 </div>
+
+---
 
 ---
 
@@ -113,10 +165,11 @@ Mission: Turning ideas into reality through code
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=itstoseef&bg_color=171D1B&color=C8D3CC&line=8FA99A&point=EFF3EF&area=true&hide_border=true"/>
+<img width="100%" src="https://ghchart.rshah.org/647F70/itstoseef" alt="Contribution Calendar"/>
 
 </div>
 
+---
 ---
 
 ## 🎯 My Philosophy
@@ -135,14 +188,19 @@ Every line of code is a step toward something greater.
 
 <div align="center">
 
+## ✦ Let's Connect
+
+*Always curious. Always creating.*
+
 <a href="https://github.com/itstoseef">
-<img src="https://img.shields.io/badge/GitHub-itstoseef-35453E?style=for-the-badge&logo=github&logoColor=EFF3EF"/>
+<img src="https://img.shields.io/badge/GitHub-itstoseef-35453E?style=for-the-badge&logo=github&logoColor=EFF3EF&labelColor=171D1B"/>
 </a>
 
-<br><br>
+<br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1500&color=647F70&center=true&vCenter=true&width=500&lines=Thanks+for+visiting+my+profile!;Keep+Learning.+Keep+Building."/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1200&color=647F70&center=true&vCenter=true&width=600&height=45&lines=Thanks+for+stopping+by!;Every+line+of+code+matters.;See+you+in+the+next+commit!"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:171D1B,50:35453E,100:647F70&height=130&section=footer&text=Stay%20Curious.%20Keep%20Building.&fontSize=27&fontColor=EFF3EF&fontAlignY=40&animation=fadeIn&desc=DESIGNED%20BY%20ITSTOSEEF&descSize=12&descAlignY=70"/>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:171D1B,50:35453E,100:647F70&height=120&section=footer"/>
