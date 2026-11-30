@@ -14,16 +14,37 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" width="28%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<div align="center">
 
-- 🎓 BS Software Engineering
-- 💻 Software Development
-- ☕ Java & OOP
-- 🌐 Web Development
-- ⚙️ 8086 Assembly
-- 🧠 Problem Solving
+<img width="100%" src="./coding.gif" alt="Developer Workspace Animation"/>
 
-<br clear="all"/>
+<h3>Software Engineering Student</h3>
+
+Passionate about software development, technology and problem-solving.
+
+<img src="https://img.shields.io/badge/Java%20%26%20OOP-35453E?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Software%20Development-647F70?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Problem%20Solving-35453E?style=for-the-badge"/>
+
+</div>
+
+### Technical Interests
+
+- Software Engineering & Development
+- Java & Object-Oriented Programming
+- Programming Fundamentals (PF)
+- Introduction to Computing (ITC)
+- Computer Organization & Assembly Language
+- Web Development
+- Software Design & UML
+
+<div align="center">
+
+<img width="95%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=8FA99A&center=true&vCenter=true&width=450&height=40&lines=Learn.+Develop.+Innovate.;Turning+Ideas+Into+Code."/>
+
+</div>
 
 ---
 ## 🧬 Developer Profile
