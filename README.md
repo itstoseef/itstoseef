@@ -12,22 +12,21 @@
 
 ---
 
----
-
 ## 👨‍💻 About Me
 
-<img align="right" width="150" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img align="right" width="25%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
 - 🎓 BS Software Engineering Student
 - 💻 Programming & Software Development
 - ☕ Java & Object-Oriented Programming
+- 🧩 Programming Fundamentals
+- 🖥️ Introduction to Computing
 - ⚙️ 8086 Assembly Language
 - 🌐 Web Development
-- 🧠 Logical Thinking & Problem Solving
+- 📐 Software Design & UML
+- 🧠 Problem Solving
 
 <br clear="all"/>
-
----
 
 ---
 
