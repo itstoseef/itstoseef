@@ -14,13 +14,16 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" width="30%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img align="right" width="28%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
 - 🎓 BS Software Engineering
 - 💻 Software Development
 - ☕ Java & OOP
 - 🌐 Web Development
+- ⚙️ 8086 Assembly
 - 🧠 Problem Solving
+
+<br clear="all"/>
 
 ---
 ## 🧬 Developer Profile
