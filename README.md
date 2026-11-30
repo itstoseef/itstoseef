@@ -1,32 +1,33 @@
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/itstoseef/itstoseef/main/banner.svg" alt="Toseef ur Rehman"/>
+<img width="100%" src="./banner.svg" alt="Toseef ur Rehman"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=647F70&center=true&vCenter=true&width=700&lines=Hey+there!+I'm+Toseef;Software+Engineering+Student;Programming+Fundamentals;Introduction+to+Computing;Java+%26+OOP+Enthusiast;Assembly+Language+Learner;Web+Development+Enthusiast;Turning+Ideas+Into+Code"/>
+<img width="95%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=8FA99A&center=true&vCenter=true&width=420&height=45&lines=Software+Engineering+Student;Java+%26+OOP;Programming+Fundamentals;Web+Development;Assembly+Language"/>
 
-<br>
+<img width="140" src="https://img.shields.io/badge/Developer-itstoseef-35453E?style=flat&logo=github"/>
 
-<img src="https://img.shields.io/badge/Developer-itstoseef-3F5148?style=for-the-badge&logo=github&logoColor=EFF3EF&labelColor=171D1B"/>
-<img src="https://img.shields.io/badge/Status-Always%20Learning-647F70?style=for-the-badge&labelColor=171D1B"/>
+<img width="150" src="https://img.shields.io/badge/Status-Always%20Learning-647F70?style=flat"/>
 
 </div>
 
 ---
 
+---
+
 ## 👨‍💻 About Me
 
-<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img align="right" width="150" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
 - 🎓 BS Software Engineering Student
-- 💻 Passionate about Programming and Technology
-- ☕ Exploring Java and OOP
-- ⚙️ Learning Assembly Language
-- 🌐 Exploring Web Development
-- 🧠 Interested in Problem Solving
-- 🚀 Building my technical portfolio
-- 🌱 Always learning something new
+- 💻 Programming & Software Development
+- ☕ Java & Object-Oriented Programming
+- ⚙️ 8086 Assembly Language
+- 🌐 Web Development
+- 🧠 Logical Thinking & Problem Solving
 
 <br clear="all"/>
+
+---
 
 ---
 
