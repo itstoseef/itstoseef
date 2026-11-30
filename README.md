@@ -14,19 +14,14 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" width="25%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img align="right" width="32%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-- 🎓 BS Software Engineering Student
-- 💻 Programming & Software Development
-- ☕ Java & Object-Oriented Programming
-- 🧩 Programming Fundamentals
-- 🖥️ Introduction to Computing
-- ⚙️ 8086 Assembly Language
+- 🎓 Software Engineering Student
+- 💻 Software Development
+- ☕ Java & OOP
 - 🌐 Web Development
-- 📐 Software Design & UML
+- ⚙️ Assembly Language
 - 🧠 Problem Solving
-
-<br clear="all"/>
 
 ---
 
