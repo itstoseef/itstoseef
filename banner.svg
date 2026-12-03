@@ -1,37 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250">
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="t">
+<title id="t">Toseef ur Rehman - Software Engineering Student</title>
 <defs>
   <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-    <stop offset="0%" stop-color="#171D1B"/>
-    <stop offset="50%" stop-color="#35453E"/>
-    <stop offset="100%" stop-color="#647F70"/>
+    <stop offset="0%" stop-color="#0D1311"/>
+    <stop offset="50%" stop-color="#26372F"/>
+    <stop offset="100%" stop-color="#5E7C6B"/>
   </linearGradient>
+  <radialGradient id="g1" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#7FE3B2" stop-opacity=".6"/>
+    <stop offset="100%" stop-color="#7FE3B2" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="g2" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#6FC3DD" stop-opacity=".5"/>
+    <stop offset="100%" stop-color="#6FC3DD" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="glass" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".18"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity=".04"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".7"/>
+    <stop offset="50%" stop-color="#FFFFFF" stop-opacity=".08"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity=".4"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#7FE3B2"/>
+    <stop offset="100%" stop-color="#6FC3DD"/>
+  </linearGradient>
+  <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#FFFFFF" stop-opacity=".85"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity=".08"/>
+  </pattern>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+  <clipPath id="round"><rect width="1000" height="250" rx="16"/></clipPath>
 </defs>
 
-<rect width="1000" height="250" rx="12" fill="url(#bg)"/>
+<g clip-path="url(#round)">
+  <rect width="1000" height="250" fill="url(#bg)"/>
+  <rect width="1000" height="250" fill="url(#dots)"/>
 
-<circle cx="150" cy="120" r="83" fill="#171D1B" stroke="#647F70" stroke-width="2"/>
+  <circle cx="150" cy="40" r="130" fill="url(#g1)" filter="url(#blur)">
+    <animate attributeName="cx" values="150;230;150" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="880" cy="215" r="150" fill="url(#g2)" filter="url(#blur)">
+    <animate attributeName="cy" values="215;170;215" dur="12s" repeatCount="indefinite"/>
+  </circle>
 
-<circle cx="150" cy="120" r="94" fill="none" stroke="#647F70" stroke-width="4"/>
+  <!-- glass card -->
+  <rect x="26" y="26" width="948" height="198" rx="28" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="28" y="28" width="944" height="70" rx="26" fill="#FFFFFF" fill-opacity=".05"/>
 
-<circle cx="150" cy="120" r="94" fill="none" stroke="#D1DED4" stroke-width="5" stroke-dasharray="145 446" stroke-linecap="round">
+  <!-- logo -->
+  <circle cx="150" cy="125" r="70" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.5"/>
+  <circle cx="150" cy="125" r="82" fill="none" stroke="#FFFFFF" stroke-opacity=".15" stroke-width="3"/>
+  <circle cx="150" cy="125" r="82" fill="none" stroke="url(#accent)" stroke-width="4" stroke-dasharray="130 385" stroke-linecap="round">
+    <animateTransform attributeName="transform" type="rotate" from="0 150 125" to="360 150 125" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <ellipse cx="150" cy="125" rx="56" ry="19" transform="rotate(-30 150 125)" fill="none" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="1.5"/>
+  <text x="150" y="141" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="54" fill="#FFFFFF">TR</text>
+  <text x="150" y="168" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="3" fill="#E3F2E9">ITSTOSEEF</text>
 
-<animateTransform attributeName="transform" type="rotate" from="0 150 120" to="360 150 120" dur="5s" repeatCount="indefinite"/>
+  <!-- divider -->
+  <line x1="268" y1="66" x2="268" y2="184" stroke="url(#accent)" stroke-opacity=".6" stroke-width="2" stroke-linecap="round"/>
 
-</circle>
+  <!-- text -->
+  <text x="620" y="105" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#FFFFFF">Toseef ur Rehman</text>
+  <text x="620" y="145" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#D9F3E5">Think. Code. Create. Innovate.</text>
 
-<ellipse cx="150" cy="125" rx="65" ry="23" transform="rotate(-30 150 125)" fill="none" stroke="#8FA99A" stroke-width="2"/>
+  <!-- subtitle pill -->
+  <rect x="460" y="165" width="320" height="32" rx="16" fill="url(#glass)" stroke="url(#edge)" stroke-width="1"/>
+  <text x="620" y="186" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" letter-spacing="2" fill="#FFFFFF">SOFTWARE ENGINEERING STUDENT</text>
 
-<text x="150" y="140" text-anchor="middle" font-family="Georgia" font-style="italic" font-size="68" fill="#EFF3EF">TR</text>
-
-<text x="150" y="172" text-anchor="middle" font-family="Arial" font-size="11" letter-spacing="3" fill="#A8B9AC">ITSTOSEEF</text>
-
-<text x="610" y="100" text-anchor="middle" font-family="Arial" font-size="48" font-weight="bold" fill="#EFF3EF">Toseef ur Rehman</text>
-
-<text x="610" y="145" text-anchor="middle" font-family="Arial" font-size="24" fill="#D1DED4">Think. Code. Create. Innovate.</text>
-
-<text x="610" y="183" text-anchor="middle" font-family="Arial" font-size="13" letter-spacing="4" fill="#C8D3CC">SOFTWARE ENGINEERING STUDENT</text>
-
-<path d="M0 225 Q250 190 500 225 T1000 215 V250 H0Z" fill="#EFF3EF" opacity=".09"/>
-
+  <!-- bottom shimmer -->
+  <rect x="60" y="212" width="880" height="2" rx="1" fill="url(#accent)" opacity=".35"/>
+  <rect x="-200" y="211" width="200" height="4" rx="2" fill="url(#sweep)">
+    <animate attributeName="x" values="-200;1000" dur="4s" repeatCount="indefinite"/>
+  </rect>
+</g>
 </svg>
